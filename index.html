@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine 💕</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Will you be my Valentine? 💖</h1>
+  <p class="sub">Official invite from your long-distance boyfriend ❤️</p>
+
+  <div class="buttons">
+    <button class="yes" onclick="yesClicked()">YES 💕</button>
+    <button class="no" id="noBtn" onmouseover="moveNo()">No 😒</button>
+  </div>
+
+  <div id="result" class="hidden">
+    <h2>Good choice babu 😌</h2>
+    <p>You unlocked unlimited hugs, kisses & cuddles 🤍</p>
+    <p class="forever">Now you’re stuck with me forever ♾️</p>
+  </div>
+
+  <h2 class="section">🎁 Secret Surprises</h2>
+  <div class="gifts">
+    <div class="gift" onclick="openGift()">🎁</div>
+    <div class="gift" onclick="openGift()">🎁</div>
+    <div class="gift" onclick="openGift()">🎁</div>
+    <div class="gift" onclick="openGift()">🎁</div>
+  </div>
+
+  <h2 class="section">📱 Our Virtual Date Ideas</h2>
+  <ul class="dates">
+    <li>🎬 Netflix party + video call</li>
+    <li>🍕 Order same food & judge each other</li>
+    <li>🌙 Late night talks → sleeping together</li>
+    <li>🎵 Playlist exchange (you’re wrong btw)</li>
+  </ul>
+
+  <h2 class="section">💌 A Secret Note For You</h2>
+  <div class="envelope" onclick="openNote()">💌</div>
+  <p id="note" class="hidden">
+    No matter the distance, my heart always finds you ❤️
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

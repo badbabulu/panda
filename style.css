@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ffd1dc, #fff);
+  color: #ff4d88;
+  text-align: center;
+}
+
+.container {
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.sub {
+  color: #ff77a9;
+}
+
+.buttons {
+  margin: 30px 0;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.yes {
+  background: #ff4d88;
+  color: white;
+}
+
+.no {
+  background: #ddd;
+}
+
+.hidden {
+  display: none;
+}
+
+.section {
+  margin-top: 50px;
+}
+
+.gifts {
+  display: grid;
+  grid-template-columns: repeat(2, 120px);
+  gap: 20px;
+  justify-content: center;
+}
+
+.gift {
+  height: 120px;
+  background: #ffe6f0;
+  border-radius: 20px;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.dates {
+  list-style: none;
+  padding: 0;
+}
+
+.dates li {
+  background: #ffe6f0;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 15px;
+  max-width: 400px;
+}
+
+.envelope {
+  font-size: 50px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.forever {
+  font-weight: bold;
+}
